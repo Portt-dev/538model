@@ -7,6 +7,7 @@ Usage:
     data = download_president_polls()
 
 Data will probably need some ex-post cleaning to be useful.
+hi
 """
 
 raise Exception("This script no longer works as RCP blocks directory access to their servers for some reason. Needs to be updated.")
